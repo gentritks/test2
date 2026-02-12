@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programs - BONEVET</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .program-section {
+            padding: 60px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .program-section:last-child {
+            border-bottom: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">BONE<span>VET</span></a>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container animate-on-scroll">
+            <h1>Our Programs</h1>
+            <p>Discover, learn, and create with our diverse educational offerings.</p>
+        </div>
+    </div>
+
+    <!-- Kids Education -->
+    <section class="program-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="program-info animate-on-scroll">
+                    <h2 style="color: var(--primary-color);">Education for Children & Youth</h2>
+                    <p class="subtitle" style="font-weight: 600; color: #666; margin-bottom: 20px;">Ages 5–14 | 2-Month
+                        Classes</p>
+                    <p>Our STEAM (Science, Technology, Engineering, Art, and Math) classes are designed to spark
+                        curiosity. We focus on learning through play, real-world projects, collaboration, and invention.
+                    </p>
+                    <ul style="margin-top: 20px; margin-bottom: 30px; list-style-type: disc; padding-left: 20px;">
+                        <li>LEGO Robotics & Education</li>
+                        <li>Littlebits & Electronics</li>
+                        <li>Scratch Programming</li>
+                        <li>Science Experiments</li>
+                    </ul>
+                    <a href="contact.html" class="btn">Register Now</a>
+                </div>
+                <div class="program-img animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1563206767-5b1d972aa46d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                        alt="Kids learning robotics" style="border-radius: 10px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Adult Training -->
+    <section class="program-section" style="background-color: var(--light-bg);">
+        <div class="container">
+            <div class="about-grid">
+                <div class="program-img animate-on-scroll" style="order: 2; @media(max-width:768px){order:1}">
+                    <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                        alt="Adults coding" style="border-radius: 10px;">
+                </div>
+                <div class="program-info animate-on-scroll" style="order: 1; @media(max-width:768px){order:2}">
+                    <h2 style="color: var(--secondary-color);">Professional Training for Adults</h2>
+                    <p>Intensive courses designed to provide technical and practical skills that directly help in
+                        employment.</p>
+                    <ul style="margin-top: 20px; margin-bottom: 30px; list-style-type: disc; padding-left: 20px;">
+                        <li>Web Development & Programming</li>
+                        <li>Graphic Design</li>
+                        <li>CNC & 3D Modeling</li>
+                        <li>Digital Marketing</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-secondary">Check Schedule</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Makerspace -->
+    <section class="program-section">
+        <div class="container">
+            <div class="text-center animate-on-scroll" style="max-width: 800px; margin: 0 auto;">
+                <h2 style="color: var(--primary-color);">Makerspace & Lab</h2>
+                <p style="font-size: 1.1rem; margin-bottom: 30px;">An environment where young people and enthusiasts can
+                    work with cutting-edge technology to solve real problems.</p>
+            </div>
+            <div class="card-grid">
+                <div class="card animate-on-scroll">
+                    <i class="fas fa-cube fa-3x" style="color: var(--secondary-color); margin-bottom: 15px;"></i>
+                    <h4>3D Printing</h4>
+                    <p>Turn digital models into physical objects.</p>
+                </div>
+                <div class="card animate-on-scroll">
+                    <i class="fas fa-robot fa-3x" style="color: var(--secondary-color); margin-bottom: 15px;"></i>
+                    <h4>Robotics</h4>
+                    <p>Build and program autonomous machines.</p>
+                </div>
+                <div class="card animate-on-scroll">
+                    <i class="fas fa-microchip fa-3x" style="color: var(--secondary-color); margin-bottom: 15px;"></i>
+                    <h4>Electronics</h4>
+                    <p>Circuit design and soldering stations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Summer Camps -->
+    <section class="section-padding text-center" style="background-color: var(--secondary-color); color: white;">
+        <div class="container animate-on-scroll">
+            <h2>Summer Camps & Activities</h2>
+            <p style="margin-bottom: 30px; opacity: 0.9;">Centered on creation, experimentation, and collaboration
+                outside traditional learning.</p>
+            <a href="contact.html" class="btn btn-primary"
+                style="background-color: var(--white); color: var(--secondary-color);">Learn More</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>BONEVET</h4>
+                    <p>From STEAM classes to professional training.</p>
+                </div>
+                <!-- Same links for consistency -->
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 BONEVET. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

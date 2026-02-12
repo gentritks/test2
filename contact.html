@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - BONEVET</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">BONE<span>VET</span></a>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container animate-on-scroll">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you. Find our centers below.</p>
+        </div>
+    </div>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="contact-wrapper">
+
+                <!-- Contact Info -->
+                <div class="contact-info animate-on-scroll">
+                    <h2 style="margin-bottom: 30px;">Get in Touch</h2>
+
+                    <div class="contact-info-item">
+                        <h3><i class="fas fa-map-marker-alt"></i> Our Centers</h3>
+                        <p><strong>Gjakova:</strong> Rruga e Tiranës, Gjakovë</p>
+                        <p><strong>Prishtina:</strong> Rruga Mujo Ulqinaku, Prishtinë</p>
+                        <p><strong>Kaçanik:</strong> Rruga Vëllezërit Çaka, Kaçanik</p>
+                        <p><strong>Kamenicë:</strong> Shtëpia e Kulturës</p>
+                        <p><strong>Mitrovicë:</strong> Qendra e Inovacionit</p>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <h3><i class="fas fa-envelope"></i> Email</h3>
+                        <p>info@bonevet.org</p>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <h3><i class="fas fa-phone"></i> Phone</h3>
+                        <p>+383 49 123 456</p>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <h3><i class="fas fa-clock"></i> Working Hours</h3>
+                        <p>Mon - Fri: 09:00 - 18:00</p>
+                        <p>Sat: 10:00 - 14:00</p>
+                        <p>Sun: Closed</p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form animate-on-scroll">
+                    <h2 style="margin-bottom: 20px;">Send a Message</h2>
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject">
+                                <option value="general">General Inquiry</option>
+                                <option value="kids">Kids Classes</option>
+                                <option value="adults">Adult Training</option>
+                                <option value="makerspace">Makerspace Access</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" placeholder="How can we help you?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Placeholder -->
+    <section
+        style="height: 400px; background-color: #ddd; display: flex; align-items: center; justify-content: center; color: #666;">
+        <div class="text-center">
+            <i class="fas fa-map-marked-alt fa-3x"></i>
+            <p style="margin-top: 10px; font-weight: 500;">Google Maps location would be embedded here.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2026 BONEVET. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
